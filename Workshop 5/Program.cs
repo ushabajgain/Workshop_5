@@ -46,6 +46,12 @@ public class Program
         avBike.Display();
         avBike.StartEngine();
         avBike.StopEngine();
+        
+        Console.WriteLine("------------------- Task 5 ------------------------");
+        ElectronicsStore store = new ElectronicsStore();
+        store.AddDevice(new Laptop("Dell", 1200));
+        store.AddDevice(new Smartphone("Samsung", 900));
+        store.ShowAllDeviceDetails();
     }
 }
 
