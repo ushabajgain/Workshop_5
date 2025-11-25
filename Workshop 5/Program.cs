@@ -1,3 +1,25 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-Console.WriteLine("Hello, World!");
+using Workshop_5;
+
+public class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("------------------ Task 1 --------------------");
+        BankAccount acc = new BankAccount("12345678", 1000);
+        Console.WriteLine("Account:" + acc.AccountNumber);
+        acc.Deposit(200);
+        acc.Withdraw(100);
+        Console.WriteLine("Balance: " + acc.Balance);
+        
+        
+        Console.WriteLine("------------------ Task 2 ---------------------");
+        Car car = new Car("Toyota", 300,12);
+        Motorcycle moto = new Motorcycle("Shakira", 30, true);
+        Console.WriteLine("\nCar Info:");
+        car.DisplayInfo();
+        Console.WriteLine("\nMotorcycle Info:");
+        moto.DisplayInfo();
+    }
+}
