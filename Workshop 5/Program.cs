@@ -23,11 +23,20 @@ public class Program
         moto.DisplayInfo();
         
         
-        Console.WriteLine("-------------------- Task 2 --------------------");
+        Console.WriteLine("-------------------- Task 3-A (Overloading) --------------------");
         Printer printer = new Printer();
         printer.Print("Hello");
         printer.Print(30);
         printer.Print("Repeat",5);
+        
+        Console.WriteLine("------------------- Task 3-B (Overriding)------------------------");
+        NepaliTeacher nt = new NepaliTeacher();
+        EnglishTeacher et = new EnglishTeacher();
+        nt.Teaching();
+        et.Teaching();
+        nt.SalaryInfo();
+        
+        
     }
 }
 
