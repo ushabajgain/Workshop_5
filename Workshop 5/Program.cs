@@ -37,6 +37,15 @@ public class Program
         nt.SalaryInfo();
         
         
+        Console.WriteLine("------------------- Task 4 ------------------------");
+        AbsVehicle avCar = new AbsCar();
+        AbsVehicle avBike = new AbsBike();
+        avCar.Display();
+        avCar.StartEngine();
+        avCar.StopEngine();
+        avBike.Display();
+        avBike.StartEngine();
+        avBike.StopEngine();
     }
 }
 
