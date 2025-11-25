@@ -21,5 +21,13 @@ public class Program
         car.DisplayInfo();
         Console.WriteLine("\nMotorcycle Info:");
         moto.DisplayInfo();
+        
+        
+        Console.WriteLine("-------------------- Task 2 --------------------");
+        Printer printer = new Printer();
+        printer.Print("Hello");
+        printer.Print(30);
+        printer.Print("Repeat",5);
     }
 }
+
